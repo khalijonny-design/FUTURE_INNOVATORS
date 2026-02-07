@@ -1,0 +1,263 @@
+/* ==========================
+   GENERAL PAGE STYLING
+   ========================== */
+body {
+  margin: 0;                   /* Remove default browser spacing */
+  padding: 0;
+  font-family: Arial, sans-serif; /* Clean, readable font */
+  background-color: #f4f6f8;      /* Light gray background */
+}
+
+/* ==========================
+   NAVIGATION BAR
+   ========================== */
+.navbar {
+  list-style: none;           /* Remove bullets */
+  display: flex;              /* Arrange menu items horizontally */
+  justify-content: center;    /* Center the menu */
+  background-color: #0d3b66; /* Dark blue background */
+  padding: 15px 0;            /* Top & bottom spacing */
+  margin: 0;                  /* Remove default margin */
+}
+
+.navbar li {
+  margin: 0 20px;             /* Space between menu items */
+}
+
+.navbar a {
+  text-decoration: none;      /* Remove underline from links */
+  color: white;               /* White text */
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.3s;           /* Smooth hover animation */
+}
+
+.navbar a:hover {
+  color: #00a6fb;             /* Light blue when hovering */
+}
+
+/* ==========================
+   HERO SECTION
+   ========================== */
+.hero {
+  text-align: center;                                   /* Center all content */
+  padding: 100px 20px;                                  /* Top & bottom spacing */
+  background: linear-gradient(to right, #0d3b66, #00a6fb); /* Gradient background */
+  color: white;                                        /* White text */
+}
+
+.hero h1 {
+  font-size: 50px;        /* Big main title */
+  margin-bottom: 20px;    /* Space below heading */
+}
+
+.hero p {
+  font-size: 22px;        /* Slogan text size */
+  margin-bottom: 30px;    /* Space below paragraph */
+}
+
+/* Button inside hero */
+.hero .btn {
+  background-color: #ffb703;  /* Orange button */
+  color: #0d3b66;             /* Dark blue text inside button */
+  padding: 15px 30px;         /* Top/bottom, left/right spacing */
+  text-decoration: none;       /* Remove underline */
+  font-weight: bold;
+  border-radius: 8px;          /* Rounded corners */
+  transition: 0.3s;            /* Smooth hover */
+}
+
+.hero .btn:hover {
+  background-color: #faa307;   /* Darker orange on hover */
+}
+
+/* ==========================
+   FOOTER
+   ========================== */
+footer {
+  background-color: #0d3b66;  /* Same dark blue as navbar */
+  color: white;               /* White text */
+  text-align: center;         /* Centered text */
+  padding: 15px 0;            /* Top & bottom padding */
+  font-size: 14px;            /* Smaller text size */
+}
+/* ==========================
+   About Page Sections
+   ========================== */
+.about-section {
+  padding: 60px 20px;             /* Top & bottom spacing */
+  background-color: #e6f0ff;      /* Light blue background for section */
+  text-align: center;             /* Centered text */
+}
+
+.about-section h2 {
+  color: #0d3b66;                 /* Dark blue headings */
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  font-size: 18px;                /* Slightly bigger paragraph text */
+  max-width: 800px;               /* Limit width for readability */
+  margin: 0 auto;                 /* Center paragraph horizontally */
+  line-height: 1.6;               /* Spacing between lines */
+}
+/* ==========================
+   Activities Section
+   ========================== */
+.activities-section {
+  padding: 60px 20px;           /* Top & bottom spacing */
+  text-align: center;           /* Center heading */
+}
+
+.activities-section h2 {
+  color: #0d3b66;               /* Dark blue heading */
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+/* Flex container for all activity cards */
+.activities-container {
+  display: flex;                /* Flexbox layout */
+  flex-wrap: wrap;              /* Allow wrapping on small screens */
+  justify-content: center;      /* Center the cards horizontally */
+  gap: 30px;                    /* Space between cards */
+}
+
+/* Individual activity card styling */
+.activity-card {
+  background-color: #e6f0ff;   /* Light blue card */
+  padding: 20px;
+  width: 250px;                /* Fixed card width */
+  border-radius: 12px;         /* Rounded corners */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Soft shadow */
+  transition: transform 0.3s;  /* Smooth hover effect */
+}
+
+.activity-card h3 {
+  color: #0d3b66;
+  margin-bottom: 15px;
+}
+
+.activity-card p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Hover effect for cards */
+.activity-card:hover {
+  transform: translateY(-5px); /* Slight lift on hover */
+}
+/* ==========================
+   Members Section
+   ========================== */
+.members-section {
+  padding: 60px 20px;           /* Top & bottom spacing */
+  text-align: center;
+}
+
+.members-section h2 {
+  color: #0d3b66;               /* Dark blue heading */
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+/* Flex container for member cards */
+.members-container {
+  display: flex;                /* Flex layout */
+  flex-wrap: wrap;              /* Wrap on small screens */
+  justify-content: center;      /* Center horizontally */
+  gap: 30px;                    /* Space between cards */
+}
+
+/* Individual member card */
+.member-card {
+  background-color: #e6f0ff;   /* Light blue card */
+  padding: 20px;
+  width: 220px;                /* Fixed card width */
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Soft shadow */
+  transition: transform 0.3s;
+}
+
+/* Member photo placeholder (circle) */
+.member-photo {
+  width: 100px;
+  height: 100px;
+  background-color: #0d3b66;  /* Dark blue circle */
+  border-radius: 50%;         /* Make it a circle */
+  margin: 0 auto 15px auto;   /* Centered with bottom space */
+}
+
+/* Member name */
+.member-card h3 {
+  color: #0d3b66;
+  margin-bottom: 5px;
+}
+
+/* Member role */
+.member-card p {
+  font-size: 16px;
+  color: #333;
+}
+
+/* Hover effect for card */
+.member-card:hover {
+  transform: translateY(-5px);
+}
+/* ==========================
+   Join Us Form Section
+   ========================== */
+.join-section {
+  padding: 60px 20px;            /* Top & bottom spacing */
+  text-align: center;
+}
+
+.join-section h2 {
+  color: #0d3b66;                /* Dark blue heading */
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+/* Form container */
+.join-form {
+  max-width: 500px;               /* Limit form width */
+  margin: 0 auto;                 /* Center form */
+  display: flex;
+  flex-direction: column;         /* Stack inputs vertically */
+  gap: 15px;                      /* Space between fields */
+}
+
+/* Labels */
+.join-form label {
+  font-weight: bold;
+  text-align: left;
+}
+
+/* Inputs and textarea */
+.join-form input,
+.join-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  width: 100%;                    /* Full width */
+  box-sizing: border-box;          /* Include padding in width */
+}
+
+/* Submit button */
+.join-form button {
+  padding: 15px;
+  background-color: #ffb703;      /* Orange button */
+  color: #0d3b66;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.join-form button:hover {
+  background-color: #faa307;      /* Darker orange on hover */
+}
